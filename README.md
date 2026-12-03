@@ -1,4 +1,4 @@
-# itelec1-remoto_fabrigas_pantaleon
+# itelec1-
 Remoto, John Jesnel A.
 Fabrigas, Charles Jenson O.
 Pantaleon, Laurence Johnvel J.
