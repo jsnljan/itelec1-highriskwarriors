@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1f2d33; background: #f6f9fa; line-height: 1.5; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+main.container { padding-top: 24px; padding-bottom: 40px; min-height: 60vh; }
+img { max-width: 100%; }
+
+.site-header { background: #154c5c; color: #fff; padding: 20px 0; }
+.brand { margin: 0; font-size: 1.8rem; }
+.tagline { margin: 4px 0 0; opacity: .85; }
+
+.navbar { background: #0f3945; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
+.nav-links a { color: #dce9ed; text-decoration: none; padding: 12px 14px; }
+.nav-links a:hover, .nav-links a.active { background: #e8a33d; color: #1f2d33; }
+
+.hero { background: #e4eff2; border-radius: 8px; padding: 32px 20px; margin-bottom: 28px; }
+.hero h2 { margin-top: 0; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #d3dde0; border-radius: 8px; padding: 16px; }
+.card h3 { margin: 8px 0; }
+.badge { display: inline-block; background: #e4eff2; color: #154c5c; font-size: .8rem; padding: 2px 8px; border-radius: 12px; }
+.badge.status { font-size: .95rem; background: #e8a33d; color: #1f2d33; font-weight: bold; padding: 3px 12px; }
+.price { font-weight: bold; color: #154c5c; }
+
+.btn { display: inline-block; background: #154c5c; color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; text-decoration: none; cursor: pointer; font-size: 1rem; }
+.btn:hover { background: #0f3945; }
+.btn-light { background: #d3dde0; color: #1f2d33; }
+
+.filter-form { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+.filter-form input, .filter-form select { padding: 10px; border: 1px solid #b8c4c8; border-radius: 6px; font-size: 1rem; }
+.filter-form input { flex: 1 1 200px; }
+
+.contact-form { max-width: 560px; display: flex; flex-direction: column; gap: 6px; }
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form select, .contact-form textarea { padding: 10px; border: 1px solid #b8c4c8; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+.contact-form label { font-weight: bold; margin-top: 8px; }
+.contact-form label.check { font-weight: normal; margin-top: 2px; display: block; }
+.contact-form .btn { margin-top: 12px; align-self: flex-start; }
+.service-group { border: 1px solid #d3dde0; border-radius: 6px; padding: 8px 12px; margin: 4px 0; background: #fff; }
+.service-group legend { font-weight: bold; color: #154c5c; padding: 0 6px; }
+.error { color: #b3261e; margin: 0; font-size: .9rem; }
+.note { background: #e4eff2; padding: 8px 12px; border-radius: 6px; }
+
+.detail p { margin: 4px 0; }
+.table { width: 100%; border-collapse: collapse; background: #fff; }
+.table th, .table td { border: 1px solid #d3dde0; padding: 8px 10px; text-align: left; }
+.table thead th { background: #154c5c; color: #fff; }
+.timeline { list-style: none; padding-left: 0; border-left: 3px solid #154c5c; margin-left: 6px; }
+.timeline li { padding: 6px 0 10px 14px; }
+.muted { color: #66777d; font-size: .85rem; margin-left: 8px; }
+
+.alert { padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; }
+.alert-success { background: #e3f5e7; border: 1px solid #8cc99a; color: #1b5e2f; }
+.alert-error { background: #fdeaea; border: 1px solid #e3a3a3; color: #8a1c1c; }
+
+.site-footer { background: #0f3945; color: #cfdde2; padding: 16px 0; font-size: .9rem; }
+.site-footer p { margin: 2px 0; }
+
+/* M5: admin pages */
+.admin-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+.admin-bar h2 { margin: 0; }
+.table-wrap { overflow-x: auto; }
+.actions { white-space: nowrap; }
+.actions form { display: inline; }
+.btn-small { padding: 5px 10px; font-size: .9rem; }
+.btn-danger { background: #b3261e; }
+.btn-danger:hover { background: #8a1c1c; }
+.status-form { display: flex; flex-wrap: wrap; gap: 6px; }
+.status-form select, .status-form input { padding: 6px; border: 1px solid #b8c4c8; border-radius: 6px; font-size: .9rem; }
+.status-form input { flex: 1 1 120px; }
+
+@media (max-width: 600px) {
+    .brand { font-size: 1.4rem; }
+    .nav-links a { flex: 1 1 30%; text-align: center; padding: 10px 6px; }
+    .hero { padding: 20px 14px; }
+    .table th, .table td { padding: 6px; font-size: .9rem; }
+}
